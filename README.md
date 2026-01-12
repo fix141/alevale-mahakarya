@@ -45,7 +45,7 @@ Aplikasi mobile e-commerce produk kerajinan tangan yang memungkinkan pengguna un
 **Scope: User Engagement**
 - **Register:** Pendaftaran akun baru dengan penyimpanan session lokal.
 - **Lihat Riwayat Pesanan:** Filter history pesanan yang telah selesai.
-- **Review Produk:** Fitur rating bintang dan ulasan (muncul setelah barang diterima).
+- **Forgot Password:** Fitur untuk ubah password dengan mengirim link ke MailTrap.
 - **Hubungi Admin / CS:** Halaman bantuan dengan direct link ke WhatsApp/Email.
 
 ---
